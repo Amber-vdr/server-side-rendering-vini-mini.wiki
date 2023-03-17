@@ -62,6 +62,8 @@ In de head heb ik de navigatie geplaatst zodat ik de navigatie, maar op 1 pagina
 ```
 
 ## Index.ejs
+
+Hieronder is de code van de index.ejs. Hier laad ik de data in van de api. Ik laad de categorie database in door middel van de `forEach` loop. Door dit in de pagina te zetten, kan ik de data zoals titel en foto's inladen.
  ```ejs
 <%- include('./partials/head') %>
 <main class="main-content">
