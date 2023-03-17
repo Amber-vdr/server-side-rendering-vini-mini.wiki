@@ -1,1 +1,1 @@
-Yes
+Ik heb tijdens de ontwerpfase vooral inspiratie opgedaan op Pinterest. Omdat ik bij een nieuwe opdrachtgever zit, is alles vers en had ik niet veel inspiratie en wist ik gewoon niet wat ik wilde maken. Ik heb daarom verschillende website op Pinterest gevonden en bewaard om daar de volgende sprint meer aandacht aan te besteden. Ik wist dat ik deze sprint iets simpels wilde maken om beter bekend te raken met Node.
