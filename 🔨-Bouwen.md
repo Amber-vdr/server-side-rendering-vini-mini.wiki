@@ -88,3 +88,58 @@ Hieronder is de code van de index.ejs. Hier laad ik de data in van de api. Ik la
 </main>
 <%- include('./partials/foot') %>
 ```
+
+## Pinda.ejs
+Heel veel code, I know. Maar het komt ook omdat er erg veel gebeurd op deze pagina wat best belangrijk is. De `forEach` loop gaat door de producten database heen en laat alle data zien waardoor niks herhaald wordt. Binnen de categorie `Pinda` zijn er een aantal producten wat je kan laten zien. Dit zijn mijn eerste pinda in 3 en 6 stappen, een opvolgkit en pinda presentje. 
+```ejs
+<main class="main-content">
+    <% producten.forEach(product => { %> <% if(product.categorie.titel === "Pinda") { %>
+    <section class="container">
+        <article class="row">
+            <div class="image">
+                <div class="details">
+                    <h2><span><%= product.titel %></span></h2>
+                    <% if(product.titel === "Mijn eerste pinda in 6 stappen") { %>
+                    <img class="logo-allergy" src="/Pinda-6-stappen.png" alt="Mijn eerste pinda in 6 stappen" />
+                    <div class="category">
+                        <a href="/<%= product.titel %>" class="product-info">Prijs &euro;<span><%= product.prijs %></span></a>
+                        <div class="icon-links">
+                            <a href="#"><i class="fas fa-heart"></i></a>
+                            <a href="#"><i class="fa-sharp fa-solid fa-share-from-square"></i></a>
+                        </div>
+                    </div>
+                    <% } else if(product.titel === "Mijn eerste pinda in 3 stappen") { %>
+                    <img class="logo-allergy" src="/Pinda-3-stappen.png" alt="Mijn eerste pinda in 3 stappen" />
+                    <div class="category">
+                        <a href="/<%= product.titel %>" class="product-info">Prijs &euro;<span><%= product.prijs %></span></a>
+                        <div class="icon-links">
+                            <a href="#"><i class="fas fa-heart"></i></a>
+                            <a href="#"><i class="fa-sharp fa-solid fa-share-from-square"></i></a>
+                        </div>
+                    </div>
+                    <% } else if(product.titel === "Pinda Opvolgkit") { %>
+                    <img class="logo-allergy" src="/Pinda-opvolgkit.png" alt="Pinda opvolgkit" />
+                    <div class="category">
+                        <a href="/<%= product.titel %>" class="product-info">Prijs &euro;<span><%= product.prijs %></span></a>
+                        <div class="icon-links">
+                            <a href="#"><i class="fas fa-heart"></i></a>
+                            <a href="#"><i class="fa-sharp fa-solid fa-share-from-square"></i></a>
+                        </div>
+                    </div>
+                    <% } else if(product.titel === "Pinda presentje") { %>
+                    <img class="logo-allergy" src="<%= product.plaatjes[0].url %>" alt="Pinda presentje" />
+                    <div class="category">
+                        <a href="/<%= product.titel %>" class="product-info">Prijs &euro;<span><%= product.prijs %></span></a>
+                        <div class="icon-links">
+                            <a href="#"><i class="fas fa-heart"></i></a>
+                            <a href="#"><i class="fa-sharp fa-solid fa-share-from-square"></i></a>
+                        </div>
+                    </div>
+                    <% } %>
+                </div>
+            </div>
+        </article>
+    </section>
+</main>
+<% } %> <% }); %>
+```
