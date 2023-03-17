@@ -63,7 +63,7 @@ In de head heb ik de navigatie geplaatst zodat ik de navigatie, maar op 1 pagina
 
 ## Index.ejs
 
-Hieronder is de code van de index.ejs. Hier laad ik de data in van de api. Ik laad de categorie database in door middel van de `forEach` loop. Door dit in de pagina te zetten, kan ik de data zoals titel en foto's inladen.
+Hieronder is de code van de index.ejs. Hier laad ik de data in van de api. Ik laad de categorie database in door middel van de `forEach` loop waardoor de de data automatisch wordt ingeladen, maakt niet uit hoeveel data erin zit. Hierdoor hoefde ik, maar 1 kaartje te coderen, en niet meerdere. Door dit in de pagina te zetten, kan ik de data zoals titel en foto's inladen.
  ```ejs
 <%- include('./partials/head') %>
 <main class="main-content">
