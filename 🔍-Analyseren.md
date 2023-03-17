@@ -1,4 +1,4 @@
-In deze fase heb ik geïnventariseerd wat er moet gebeuren om mijn taak uit te kunnen voeren. Ik heb de inventarisatie begonnen door eerst te kiezen welke user story ik wilde. Ik heb gekozen voor user story #23 - Als ouder wil ik een overzicht zien van alle voedingssupplement producten, zodat ik kan achterhalen of er een geschikt product voor mijn Vini Mini bij zit.
+In deze fase heb ik geïnventariseerd wat er moet gebeuren om mijn taak uit te kunnen voeren. Ik ben de inventarisatie begonnen door eerst te kiezen welke user story ik wilde. Ik heb gekozen voor user story #23 - Als ouder wil ik een overzicht zien van alle voedingssupplement producten, zodat ik kan achterhalen of er een geschikt product voor mijn Vini Mini bij zit.
 
 Ik had voor deze sprint gekozen voor een wat makkelijkere user story, zodat ik me meer kon verdiepen in Node en mezelf leer om makkelijker door Node te navigeren. In de volgende sprint wil ik meer aandacht besteden aan de opmaak en een mooie website bouwen voor de opdrachtgever.
 
