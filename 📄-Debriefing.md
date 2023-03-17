@@ -2,6 +2,7 @@
 * Uitvoerende: Amber v/d Reijden
 * Datum: 06-03-2023
 * Project: server-side-rendering
+* User story: #23 Als ouder wil ik een overzicht zien van alle voedingssupplement producten, zodat ik kan achterhalen of er een geschikt product voor mijn Vini Mini bij zit
 
 ## 📂 Achtergrondinformatie
 Ontwerp en ontwikkel een server-side website voor een opdrachtgever.
