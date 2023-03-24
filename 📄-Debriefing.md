@@ -3,6 +3,9 @@
 * Datum: 06-03-2023
 * Project: server-side-rendering
 * User story: #23 Als ouder wil ik een overzicht zien van alle voedingssupplement producten, zodat ik kan achterhalen of er een geschikt product voor mijn Vini Mini bij zit
+* Het briefing en debriefing document kan je hier vinden: 
+[Briefing-en-Debriefing-Vini-Mini.docx](https://github.com/Amberhva/server-side-rendering-vini-mini/files/11061153/Briefing-en-Debriefing-Vini-Mini.docx)
+
 
 ## 📂 Achtergrondinformatie
 Ontwerp en ontwikkel een server-side website voor een opdrachtgever.
