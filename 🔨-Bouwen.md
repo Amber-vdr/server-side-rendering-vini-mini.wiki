@@ -90,7 +90,7 @@ Hieronder is de code van de index.ejs. Hier laad ik de data in van de api. Ik la
 ```
 
 ## Pinda.ejs
-Heel veel code, I know. Maar het komt ook omdat er erg veel gebeurd op deze pagina wat best belangrijk is. De `forEach` loop gaat door de producten database heen en laat alle data zien waardoor niks herhaald wordt. Binnen de categorie `Pinda` zijn er een aantal producten wat je kan laten zien. Dit zijn mijn eerste pinda in 3 en 6 stappen, een opvolgkit en pinda presentje. 
+Heel veel code, I know. Maar het komt ook omdat er erg veel gebeurd op deze pagina wat best belangrijk is. De `forEach` loop gaat door de producten database heen en laat alle data zien waardoor niks herhaald wordt. Binnen de categorie `Pinda` zijn er een aantal producten wat je kan laten zien. Dit zijn mijn eerste pinda in 3 en 6 stappen, een opvolgkit en pinda presentje. De `if statement` die je ziet, zorgt ervoor dat wanneer er een product is met de titel: `Mijn eerste pinda in 6 stappen`, dat er alleen de titel, foto, product informatie en prijs wordt laten zien van dat betreffende product. Dit is ook zo met de andere producten `Mijn eerste pinda in 3 stappen`, `Pinda opvolgkit` en `Pinda presentje`.
 ```ejs
 <main class="main-content">
     <% producten.forEach(product => { %> <% if(product.categorie.titel === "Pinda") { %>
